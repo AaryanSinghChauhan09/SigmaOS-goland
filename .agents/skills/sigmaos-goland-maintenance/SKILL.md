@@ -1,6 +1,6 @@
 ---
 name: sigmaos-goland-maintenance
-description: Maintain SigmaOS-goland (system): SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-goland (system): SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-goland Maintenance & Parity Skill
