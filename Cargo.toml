@@ -3,7 +3,7 @@ name = "sigmaos-goland"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-goland"
+description = "SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers."
 [[bin]]
 name = "sigmaos-goland"
 path = "src/main.rs"
