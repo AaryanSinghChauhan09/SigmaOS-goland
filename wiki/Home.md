@@ -1,10 +1,10 @@
 # SigmaOS-goland
 
-SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers.
+Integration for GoLand IDE: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-goland` — SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-goland` — Integration for GoLand IDE: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

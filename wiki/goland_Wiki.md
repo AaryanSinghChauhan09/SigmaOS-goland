@@ -1,6 +1,6 @@
 # SigmaOS-goland Component Wiki
 
-SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers.
+Integration for GoLand IDE: package management, config deployment, and CLI helpers.
 
 ## Overview
 

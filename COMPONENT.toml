@@ -3,7 +3,7 @@ name = "SigmaOS-goland"
 tier = 2
 stability = "beta"
 language = "shell"
-description = "SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers."
+description = "Integration for GoLand IDE: package management, config deployment, and CLI helpers."
 license = "GPL-3.0-or-later"
 upstream = []
 

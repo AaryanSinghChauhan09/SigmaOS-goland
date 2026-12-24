@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-goland` code, tests, manifests, or do
 |-------|-------|
 | **Name** | `SigmaOS-goland` |
 | **Kebab** | `goland` |
-| **Description** | SigmaOS integration for GoLand IDE: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for GoLand IDE: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
