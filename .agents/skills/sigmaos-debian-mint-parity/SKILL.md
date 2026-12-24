@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-goland (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-goland (system, Shell).
 ---
 
 # SigmaOS-goland — Debian & Linux Mint Parity Skill
